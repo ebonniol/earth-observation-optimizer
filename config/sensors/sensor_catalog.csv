@@ -1,0 +1,8 @@
+id,type,application,resolution_m,swath_km,conditions,strategy,url,evidence
+C-SAR,C-band SAR,flood mapping,IW 5 range x 20 azimuth,250,day or night through clouds,systematic side-looking,https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/instrument,IW mode nominal resolution not GRD spacing
+MSI,multispectral,burn assessment,10 visible RGB and broad NIR | 20 red edge narrow NIR SWIR | 60 atmospheric,290,daylight cloud sensitive,systematic,https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-2/instrument,family native sampling
+OLI,multispectral,burn assessment,30 multispectral | 15 pan,185,daylight cloud sensitive,systematic,https://www.usgs.gov/landsat-missions/landsat-8,native sampling
+TIRS,thermal IR,surface temperature,100 thermal,185,cloud sensitive no sunlight required,systematic,https://www.usgs.gov/landsat-missions/landsat-8,native not resampled grid
+OLI2,multispectral,burn assessment,30 multispectral | 15 pan,185,daylight cloud sensitive,systematic,https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites,native sampling
+TIRS2,thermal IR,surface temperature,100 thermal,185,cloud sensitive no sunlight required,systematic,https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites,native not resampled grid
+VIIRS,visible infrared,active fire,370 I bands | 740 M bands,3040,day or night clouds obscure,systematic scan,https://ncc.nesdis.noaa.gov/VIIRS/aboutVIIRS.php,nominal nadir sampling not fire size

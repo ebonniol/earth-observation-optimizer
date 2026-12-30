@@ -1,0 +1,27 @@
+{
+  "attribution": "Project fixture",
+  "bounds": [
+    -119,
+    33,
+    -117,
+    35
+  ],
+  "bytes": 296,
+  "cache": "frozen",
+  "count": 1,
+  "dataset_id": "environmental_events",
+  "format": "json",
+  "notes": "Invented test values only",
+  "path": "tests/fixtures/environmental_events.json",
+  "provider": "synthetic",
+  "redistribution": "allowed",
+  "request": null,
+  "retrieved": null,
+  "schema": "environmental_events/1",
+  "sha256": "dd7648ca3e841a949c83c7a6b5c7677dee256ac4361385dc0cd4c02336c99b98",
+  "source_range": [
+    "2025-01-08T03:10:00+00:00",
+    "2025-01-08T03:10:00+00:00"
+  ],
+  "status": null
+}

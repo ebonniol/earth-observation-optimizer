@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Earth Observation · Orbit explorer</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <b><span>◉</span> Earth Observation</b><small>ORBIT EXPLORER</small
+      ><strong id="mode">Loading local data…</strong>
+    </header>
+    <main>
+      <details open id="panel">
+        <summary>Satellite layers</summary>
+        <section>
+          <div id="filters"></div>
+          <label for="pick">SPACECRAFT</label>
+          <select id="pick"></select>
+          <div id="details"></div>
+          <p id="source"></p>
+          <label
+            ><input id="track" type="checkbox" checked /> Surface track · ±60
+            min</label
+          >
+          <p>
+            Interpolated SGP4 estimates. No telemetry, imaging footprint or
+            tasking. Uncertainty increases away from epoch.
+          </p>
+          <hr />
+          <div id="events">FIRMS · No detections loaded</div>
+          <p id="notice" role="status"></p>
+        </section>
+      </details>
+      <div id="map" aria-label="Interactive Earth globe"></div>
+      <div id="place">Drag to rotate · Scroll to zoom · Select a country</div>
+    </main>
+    <footer>
+      <button id="play">Play</button>
+      <div><time id="clock"></time><small id="ref"></small></div>
+      <input
+        type="range"
+        id="time"
+        min="0"
+        max="120"
+        value="60"
+        step=".01"
+        aria-label="Preview minutes"
+      />
+      <button id="reset">Center</button>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

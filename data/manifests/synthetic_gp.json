@@ -1,0 +1,22 @@
+{
+  "attribution": "Project fixture",
+  "bounds": null,
+  "bytes": 487,
+  "cache": "frozen",
+  "count": 3,
+  "dataset_id": "synthetic_gp",
+  "format": "csv",
+  "notes": "Invented test values only",
+  "path": "tests/fixtures/synthetic_gp.csv",
+  "provider": "synthetic",
+  "redistribution": "allowed",
+  "request": null,
+  "retrieved": null,
+  "schema": "synthetic_gp/1",
+  "sha256": "295f367e38cb4e9ab6bc16da64379eb35942bbab5408ee76adaece0bbb2a9c1f",
+  "source_range": [
+    "2026-01-01T00:00:00+00:00",
+    "2026-01-01T00:00:00+00:00"
+  ],
+  "status": null
+}

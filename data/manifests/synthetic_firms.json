@@ -1,0 +1,27 @@
+{
+  "attribution": "Project fixture",
+  "bounds": [
+    -119,
+    33,
+    -117,
+    35
+  ],
+  "bytes": 117,
+  "cache": "frozen",
+  "count": 1,
+  "dataset_id": "synthetic_firms",
+  "format": "csv",
+  "notes": "Invented test values only",
+  "path": "tests/fixtures/synthetic_firms.csv",
+  "provider": "synthetic",
+  "redistribution": "allowed",
+  "request": null,
+  "retrieved": null,
+  "schema": "synthetic_firms/1",
+  "sha256": "e2e2b8630711f2ce7fd509a8753645baebe4590323e49afe2946dd6c034e4ad6",
+  "source_range": [
+    "2025-01-08T03:10:00+00:00",
+    "2025-01-08T03:10:00+00:00"
+  ],
+  "status": null
+}

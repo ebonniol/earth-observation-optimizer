@@ -1,0 +1,15 @@
+[
+  {
+    "acquired": "2025-01-08T03:10:00+00:00",
+    "confidence": "n",
+    "frp_mw": 4.2,
+    "ingested": null,
+    "instrument": "VIIRS",
+    "lat": 34.1,
+    "lon": -118.2,
+    "platform": "NOAA-20",
+    "published": null,
+    "source": "Synthetic FIRMS format",
+    "synthetic": true
+  }
+]

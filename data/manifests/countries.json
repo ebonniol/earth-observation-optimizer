@@ -1,0 +1,25 @@
+{
+  "attribution": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "bounds": [
+    -180,
+    -90,
+    180,
+    90
+  ],
+  "bytes": 308243,
+  "cache": "validated",
+  "count": 177,
+  "dataset_id": "countries",
+  "format": "geojson",
+  "notes": "Derived WGS84 Admin 0; feature index unique within snapshot",
+  "parent_sha256": "0f243aeac8ac6cf26f0417285b0bd33ac47f1b5bdb719fd3e0df37d03ea37110",
+  "path": "frontend/public/countries.geojson",
+  "provider": "NaturalEarthArchive",
+  "redistribution": "allowed",
+  "request": "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+  "retrieved": "2026-12-29T15:32:06.056041+00:00",
+  "schema": "Natural Earth 5.1.1 / GeoJSON 1",
+  "sha256": "481156c86a9c4ac3db10093c9bcd7c005ef03a02de5f5461a45df768c845f4ae",
+  "source_range": null,
+  "status": 200
+}

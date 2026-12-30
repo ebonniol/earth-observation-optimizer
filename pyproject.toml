@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eo-optimizer"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["skyfield", "sgp4", "shapely", "pyshp", "requests", "fastapi", "uvicorn", "pydantic", "filelock"]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx", "ruff"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

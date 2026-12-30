@@ -1,0 +1,22 @@
+{
+  "attribution": "Project fixture",
+  "bounds": null,
+  "bytes": 32019,
+  "cache": "frozen",
+  "count": 3,
+  "dataset_id": "synthetic",
+  "format": "json",
+  "notes": "Invented test values only",
+  "path": "frontend/public/synthetic.json",
+  "provider": "synthetic",
+  "redistribution": "allowed",
+  "request": null,
+  "retrieved": null,
+  "schema": "synthetic/1",
+  "sha256": "789d9d69826a436ca3aeb5a7533220672492c927793fde6d7e6d56be9f91cae0",
+  "source_range": [
+    "2025-12-31T23:00:00+00:00",
+    "2026-01-01T01:00:00+00:00"
+  ],
+  "status": null
+}
